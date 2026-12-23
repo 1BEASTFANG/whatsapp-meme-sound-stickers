@@ -1,0 +1,2278 @@
+{
+  "android_play_store_link": "",
+  "ios_app_store_link": "",
+  "sticker_packs": [
+    {
+      "identifier": "1",
+      "name": "Sigma & Dark Villain",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Bateman Ooo",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Homelander Im Better",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Homelander Violin",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Bateman Headphones",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Homelander Alright",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Jesse Science",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Walter Cook",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Walter Say My Name",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Bateman Stare",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Walter Falling",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Joker Society",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Oppenheimer Stare",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Saul Goodman 3D",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Thomas Shelby Smoke",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Thanos Impossible",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Thanos Do It Myself",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Gigachad Theme",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Troll Face Sigma",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Batman Stare",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Ryan Gosling Drive",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "🗿",
+            "😈"
+          ],
+          "accessibility_text": "Andrew Tate Tourner",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Humare Yaha Aisa Hi Hota Hai",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Malik Thoda Sa Galti Ho Gayi",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kisi Ko Toh Bhagna Chahiye Tha",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Lekin Ye Sala Kar Kya Raha Hai",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Radhe Bhaiya Gaye Kaam Se Meme",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "Maaf Karna Gusse Me Idhar Udhar",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Trending Surya",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "kya haal hain boy",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "girl smiling at boy",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "2",
+      "name": "Global Meme Classics",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😱",
+            "🔥"
+          ],
+          "accessibility_text": "Rock Eyebrow",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Gta Wasted",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😱",
+            "🔥"
+          ],
+          "accessibility_text": "Robert Weide",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Sad Violin",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Pedro Pascal Cry",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Huh Cat",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "John Cena Sure",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Kermit Tea",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Michael Scott No",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😱",
+            "🔥"
+          ],
+          "accessibility_text": "Speed Bark",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Bruh Sound Meme",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😱",
+            "🔥"
+          ],
+          "accessibility_text": "Directed Meme",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Angry grand pa saying hell nah green screen video",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "They had us the first half I am not gona lie meme free",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "messi goal against algeria fifa 2026 free meme video",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Nice",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Women",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kevin Hart Mic Reaction",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Nicki Minaj Oh My God Video",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Bro What Are You Talking About",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Angry Grandpa Shouts Oh Hell Nah",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "thanks love you forever",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "arey maiya wo kaa dekh liyo",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "that meetha in every group",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "bekusuro ko mara bahut mara",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "baby transform into jhon cena",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "yash and ranbeer ramayana part",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "why women lives longer then men",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mera dola ni aya dola meme video",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "lekin ye sala kar kya raha hai yaha",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "3",
+      "name": "Netaji & News Memes",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Jhoot Bolo Modiji",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Toh Kar Na Arvind Kejriwal",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jhooth Bol Raha Hai Aamir Khan",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "modi doing kirtan",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "sab changa si modi ji",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "modi ji in tamil nadu",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Kids chanting modi modi",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Pakistani kungfu master",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "modiji lavanena bhojyam",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Modi modi kid meme video",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Me on CJP vs BJP template",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Modi and melody meme video",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "nitin gadkari ethanol funny",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Modi Ji Speech in Indonesia",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "bakchod yoga at cjp protest",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "modi ji not answering media",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "modi ji I am under the water",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "baar baar jhooth bolo modi ji",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hanuman kind spotted at cjp protest",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "guy on wheel chair during cjp protest",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "dhruv rathee non sense show free video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "ghum phir kar ke phir tanav agaya modi ji",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Mere pair ke upar gaadi chad gayi angry politician",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "narendra modi bartan saf karna pani bharna majduri karna",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "jaishankar smiling when modi meets meloni free meme video template",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "politician sudden reaction change free meme video template",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sir hum is waqt Bharat ke sabse surakshit jagah par khade hain free meme video",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "CM Yogi laughing while Ravi Kishan comparing Gorakhpur with Spain free meme video",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Wo Gaya Kahan Narendra Modi",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Waqt Badal Diya Jazbaat Badal Diye",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "4",
+      "name": "Laughs & Chaos Sounds",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Wah Wah Wah",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Black Dog Laughing",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Wow Kya Ladka Hai",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Dog Funny Laughing",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Dog Riding A Buffalo",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Maza Nahi Aa Raha Hai",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Clapping Cat Greenscreen",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Boy Drinking Tea Laughing",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Chicken Screaming On Tree",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "black kid laughing in a car",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "indian streamer laughing funny",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "ishowspeed throwing headphones",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Terrified Cat Meme Video Template",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Big Guy Laughing",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Zias Laughing",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Govinda Laughing",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "African Man Laughing",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Monkey Laughing Video",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Guy Singing Laughing In Audition",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Aaha Wah Wah Wah Meme Amir Liaquat",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Crying And Laughing Puneet Superstar Video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "African Boy Crying Then Laughing Meme Video",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Mast Joke Mara Re Meme Template Laughing Meme",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Oprah Mad Laugh",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "desi pole dance in delhi metro free",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "black guy dancing on motorcycle beat",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "4 mahine ka course hai, lambai 9 inch",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Desi chacha dancing on fine shit song",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "ravi kishan singing goteshwaray funny",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "lo karlo iss shareer ke saath khilwad",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "5",
+      "name": "Animals & Cursed Clips",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "Skeleton Staring",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Black Cat With Axe",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Crocodile Ai Dance",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Cowboy Dog Riding Horse",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Singing Chihuahua Greenscreen",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "cow riding bike",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Dog push cat funny",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Dolphin and kid cute",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "monkey riding bycycle",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "monkey robbed a shop free",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "cat with axe green screen",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "dog smiling vs dog barking",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "emotional support kangaroo",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "gorilla dancing in wedding",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "ichcha dhaari naagin funny",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Funny seal playing with girl",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "monkey after drinking alcohol",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "fat monkey eating fruit funny",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "horse loose control in wedding",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "dog standing in school assembly",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Indian man riding bull meme video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "zomato guy delivering food on horse",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "dog looks confused in family gathering",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Funny dog in costume with knife meme video",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "bhains judging while chewing free meme video template",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "male gorilla trying to convince his wife free meme video",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "monkey hit a kid while on punishment free meme video template",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "mai in bhagwan ko maanta hoon donload",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "husband beats photographer in wedding",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "village fight meme video template free",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "6",
+      "name": "Friends & Squad Chaos",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ishara Coffee",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Aerobics Dance",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Desi Ilaj",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "desi parkour",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "crazy uncle",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "desi bomberman",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "boys garba nights",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "effect of winter",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "funny street food",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "desi hrithik roshan",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "desi ninja training",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "funny maulana dancing",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "making of paani puri",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "sunny dancer dancing",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "indian ladies on train",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "skater aunty on highway",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "funny security protocol",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "birthday cake bomb blast",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "chapri friend at wedding",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "aunty funny dance on road",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "bhojpuria jackson free video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "indian chachi driving ferrari",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Uncles step dancing on wedding",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "one legged man beat a guy free",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "desi michael jackson funny meme",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Man beating himself with slippers",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "desi bruce lee with nanchaku free",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "birthday cake surpirse blast free",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "when you have a reelbaaj wife free",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "chacha wildcard entry in train funny",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "7",
+      "name": "Klipy Sound Reactions",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Wee",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Yes!",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Nooo",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "clap",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Angry",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Rage",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sheesh",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Wazzzzup",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Cat kiss",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Drops mic",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Oh my God",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "How lovely!",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Brick Yells",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Funny laugh",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "im so tierd",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Pasta Kiss",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Eating Cereal",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Owl Dance",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Hakuna Matata",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Car Dancing",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kirby eating",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Parrot excited",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Excited Shimmy",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "He's a monster",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Anything Goes!",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Waving Goodbye",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Dance Momma",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Congratulations",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Freakin Excited",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Very hot potato",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "8",
+      "name": "College Bonus Legends",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "lagta hai ye pagal ho gaya akshaykumar",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "gange south indian uncle singing mummy",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "south indian movie heated conversation",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "punjabi govinda free meme video template",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "ye buddha mere beech mein bahut bolta hai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Just hanging around green screen meme video",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "akshay kumar dance at baraat meme dowmload",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "KFC vs MacD fight free meme video template",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "influencer funny dacning meme video template",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "varun dhawan performance at Indias got latent",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "vijay talapathy as CM free meme video template",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "galti se shaadi wali bus ki last seat par bethgya",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "jet spray or ak47 free meme template download.mp4",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "Aavesham fahad fasil dance free meme video template",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "calling that friend who solves everything free meme video",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "raja gujjar hum to majak kare se free meme video template",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "VPN developers after Telegram ban in India free meme video",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Japanese man beating with wooden hammer meme green screen video",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "guy sitting on chair watching ocean gets bombed meme video template downloada",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Samajh Rahe Ho",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Kisse Baat Kar Rahe The",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Malik Wo Dekho Funny Meme",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "19 20 Ka Hi To Farak Hai Bas",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Akshay Kumar Smile Funny Meme",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Pankaj Tripathi Music Template",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Sab Log Khali Chori Patata Hai",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Rajpal Yadav Ye Koi Zindagi Hai",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aapne Kaha Tha Meme Rajpal Yadav",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aag Laga Di Aag Laga Di Anu Malik",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mujhe Kyu Toda Meme Template Video",
+          "sound_file": "s30.opus"
+        }
+      ]
+    }
+  ]
+}

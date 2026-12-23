@@ -1,0 +1,2846 @@
+{
+  "android_play_store_link": "",
+  "ios_app_store_link": "",
+  "sticker_packs": [
+    {
+      "identifier": "1",
+      "name": "Desi OG Legends",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Maar Re Khopdi Tod",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "Paisa Hi Paisa Hoga",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ye Baburao Ka Style Hai",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "25 Din Mein Paisa Double",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ye Toh Dhoti Khol Raha Hai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Akshay Kumar Crying Hera Pheri",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jor Jor Se Bolke Scheme Bata De",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Jaldi Bol Subah Panvel Nikalna Hai",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Akshay Kumar tu samjha nahi",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tu Samjha Na Hera Pheri",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aurat Ka Chakkar Babu Bhaiya",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Khopdi Tod Saale Ka Hera Pheri",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "150 Rupiya Dega Phir Hera Pheri",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Utha Le Re Baba Phir Hera Pheri",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tu To Ram Nikla Re Phir Hera Pheri",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Gunda Banega Re Tu Phir Hera Pheri",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ab Aaya Na Line Pe Meme Hera Pheri Meme",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Khopdi Tod Saale Ka Phir Hera Pheri Meme",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chup Chup Bilkul Chup Phir Hera Pheri Meme",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "50 Rupay Kaat Overacting Ka Hera Pheri Meme",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ek Aur Kaam Meme Template Rajpal Yadav Meme",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Main Kya Karega Jaan Ke Meme Paresh Rawal Meme",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aali Re Aali Meme Paresh Rawal Meme Phir Hera Pheri",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "📚",
+            "💀"
+          ],
+          "accessibility_text": "Main Kya Karu Fir Job Chhod Du Abhishek Upmanyu Meme",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mere Ko Toh Aisa Dhak Dhak Horela Hai Phir Hera Pheri Meme",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hello Malik",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kyu Kya Hui",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ye Fas Gaya",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yeh Kya Hai",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ore Baba R2H",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "2",
+      "name": "Welcome & Majnu Chaos",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chabi Kaha Hai",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Welcome To Pata Nahi",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Nana Patekar Laughing",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ye Koi Tareeka Hai Golmaal",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Shakal Dekho Kitni Bholi Hai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Nana Patekar Laughing Welcome",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Akshay Kumar Smile Bhagam Bhag",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "nana on raksh bandhan",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "khatta meetha discussing vs fighting",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Uday Shetty Funny Dance",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kon Bhonk Raha Hai Welcome",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Baat To Sahi Hai Bhagam Bhag",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Miracle Miracle Welcome Meme",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Majnu Majnu Welcome Movie Meme",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Raha Nahi Jata Bhagam Bhag Meme",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Control Uday Control Welcome Meme",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aap Do Na Bandya Meme Rajpal Yadav",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Film Shooting Meme Welcome Movie Meme",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ja Puch Ke Aa Meme Welcome Movie Meme",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hum Koi Mandir Ka Ghanta Hai Hungama",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Majnu Bhai Meme Template Welcome Meme",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Mujhe Kyu Toda Meme Welcome Funny Meme",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Rajpal Yadav Confused Meme Chup Chup Ke",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Seh Lenge Thoda Sa Meme Welcome Movie Meme",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chup Chup Ke Meme Templates Rajpal Yadav Memes",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jo Bhi La Rahe Ho Do Lana Meme Chup Chup Ke",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Akshay Kumar Laughing Meme Template Bhagam Bhag",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Tune Kya Mere Ko Aida Samjha Hai Govinda Funny Meme",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Malik Bandya Meme Rajpal Yadav Chup Chup Ke Meme",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Shakal Dekho Kitni Bholi Hai Andar Se Lomdi Hai Meme",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "3",
+      "name": "Panchayat, CID & TV",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sahi Pakde Hai",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kuch Samjhe Daya",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "No Cap Bro Anupama",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Dekh Raha Hai Binod",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Iska Matlab Hai Cid",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Kuch Toh Gadbad Hai",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Ek Rapta Maara Na Cid",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jis Raah Pe Tum Gandhi",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Kaun Kehta Hai Pyar Cid",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sarpanch Ji To Chal Diye",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Gazab Bezzati Hai Panchayat",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Arey Baap Re Baap Panchayat",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "kuch baat thi usme 3 idiots",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "chinese guy explaining funny free",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "binod panchayat s5 meme templates",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Pradhan Ji Slapping Sanchiv Panchayat",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "rahul gandhi khatam bye bye tata goodbye",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "big boss qazi and scout massage moments free template",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "SRK angry on kapil sharma show free meme video template",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "rahul gandhi yahi sawal aap mujhse 100 110 din baad puchiye",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "ashneer grover in shark tank vs in bigboss free meme video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "jis rah pe tum chal rahe ho beta mahatma gandhi munna bhai mbbs free",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "amitabh bachchan disowning his son sooryavansham free meme video template",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Maza Aaya Rahul Gandhi",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yeah Yeah Yeah Meme Lallantop",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kaise Can You Explain 3 Idiots",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Are Kehna Kya Chahte Ho 3 Idiots",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ab Ye Kuch Naya Laye Hai Meme 3 Idiots",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Nahi Jhoot Bol Raha Hai 3 Idiots Meme",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Jahanpanah Tussi Great Ho Meme 3 Idiots",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "4",
+      "name": "College Roast Mode",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Abey Saale",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Arey Saale",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Bola Tune",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Bak Rahe Ho",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Matlab Kuch Bhi",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tu Toh Gaya Bete",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Arey Bete Tujhe Thakan",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ab Dekh Ab Tu Gaya Beta",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Beta Tumse Na Ho Payega",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "📚",
+            "💀"
+          ],
+          "accessibility_text": "Kyu Nahi Ho Rahi Padhai",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Kar Raha Hai Yaar Tu",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tera Toh Game Bajana Padega",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "are bete tujhe thakan nahi lag rahi modi ji",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Oh Noob",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Abey Saale Moin Akhtar",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Nikal Yahan Se Nikal Video",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "R Kelly Thats Stupid Video",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chup Kar Be Kutte Rajpal Yadav",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Bola Tune Abhishek Upmanyu Meme",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Petrol Ka Kharcha Kya Tera Baap Dega",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ha Malum Hai Chal Baap Ko Mat Sikha Meme",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "📚",
+            "💀"
+          ],
+          "accessibility_text": "Likh Lu Kahi Upsc Meme Template Zakir Khan",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ashleel Hai Ye Launda Meme Template 3 Idiots",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aaja Aaja Na",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tussi Na Jao",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Amir Khan Acha",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Khao Maa Kasam",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Oo Sarak Udhar",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Oo Safed Kapda",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Lekin Ek Second",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "5",
+      "name": "Sarcasm & Bezzati",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Baat Hai",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kaun Hai Yeh Log",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Baat Hai Sir",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Wah Kya Scene Hai",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Mast Joke Mara Re",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😹",
+            "🐾"
+          ],
+          "accessibility_text": "Yeh Sab Doglapan Hai",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Kaisa Laga Mera Majak",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Kitne Tejaswi Log Hai",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bade Khatarnak Log Hai",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Baat Kar Raha Hai",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Wah Kya Muskurahat Hai",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yeh Kya Baat Karta Hai",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hypocrisy Ki Bhi Seema",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Kya Joke Mara Hai Bhai",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kaise Kaise Log Rehte Hai",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yahi Nahi Abhi Aur Suniye",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Alag Hi Level Ka Banda Tha",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sachai Chupai Gayi Vaibhav",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Wah Kya Acting Kar Raha Hai",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bhaisaab Kuch Jyada Nahi Ho Gaya",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "baat to sahi hai",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "modiji wah kya scene hai",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "toh tumhe pata nahi ye kon hai",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "baat kuch aud thi batayi kuch aud gayi",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "kaise kaise log rahte hai yaar yaha per",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "kitne tejaswi log hain modi ji meme video",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Are You Comedy Me",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Waah Kya Scene Hai",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kuch Bhi Arnab Goswami Meme",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Aap Chronology Samajhiye Meme Amit Shah",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "6",
+      "name": "Lord Puneet & Viral",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Technologia",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Ayein Baigan",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Oye Pols Aa Gayi Pols",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Accha Samajh Gaya Puneet",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Tadban Tadban Sheru Bhai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ye Kaise Ho Gaya Arpit Bala",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Climax Abhi Baki Hai Carryminati",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "technoloia",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Ghee khatam sohail khan",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "lekin ek second carryminati",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "100 rupya mahina rajiv talwar",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "puneet superstar drinking tea",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "kis colour ki chaddi pehne ho",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "rajiv talwar 100 rupya mahina",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "puneet superstar chai mein malai",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "tu rokega mere ko puneet superstar",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aaj danish bhai zinda rehte the na",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "great khali beating puneet superstar",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "puneet superstar breaking his phone",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "puneet superstar calling sonam wangchuk papa",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "bekar hai bhaiya mai to toot gaya puneet superstar",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Paise kamaye ya na kamaye par duayein jaroor kamaye",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "rajeev talwar 100 rupya mahina meme video template",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "punnet superstar maine apna dharam parivartan kar liya hai",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sahu Viral Video",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Danish Bhai Video",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Aayein Baigan Aditya Kumar",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Sorry Puneet Superstar Video",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Puneet Superstar Accha Video",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "Kis Baat Ka 2 Lakh Rajiv Talwar",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "7",
+      "name": "Bollywood Reactions",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Rajinikanth Shit",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "Emraan Hashmi Money",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "Pookie Ravi Kishan",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mai Pagal Hu Rajpal",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Rajpal Yadav Shocked",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Arjun Kapoor Staring",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Varun Dhawan Smiling",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Haan Malum Hai Akshay",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jhooth Pe Jhooth Akshay",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "Amrish Puri His Villain Friends",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "DCP ravi kishan",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "❤️",
+            "😍"
+          ],
+          "accessibility_text": "pookie don dancing",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "sanjay dutt walking",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "salman khan laughing",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Akshay kumar crying funny",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "mai pagal hu rajpal yadav",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "sunil shetty border funny",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "ravi kishan thinking funny",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "emran hashmi showing money",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Katrina kaif movie reaction",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "arjun kapoor angry reaction",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Arjun rampal doubt full look",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "ravi kishan flexing look funny",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Salman Khan Trying To Hold Laugh",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "ravi kishan british english funny",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "ravi kishan dancing on a function",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "akshay kumar slapping rajpal yadav",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "ravi kishan gorakhpur is spain free",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Nandamuri Balakrishna Woww reaction",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "ravi kishan money follows my brother",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "8",
+      "name": "Dark Desi & Edgy",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Wasseypur Goli",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Mirzapur Munna",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Wasseypur Hazrat",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Wasseypur Chaabi",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Ashneer Doglapan",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Puneet Lord",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "💀",
+            "🔥"
+          ],
+          "accessibility_text": "Mirzapur Jalwa",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "👏",
+            "🔥"
+          ],
+          "accessibility_text": "Shabbash Beta Mirzapur",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mai Gali Nahi De Sakta",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Is Sajjan Ko Kya Takleef",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😡",
+            "💥"
+          ],
+          "accessibility_text": "Thappad Se Darr Nahi Lagta",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bhai Bahut Neech Aadmi Hai",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chup kuch keh mat dio",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Crime ho sakta he par Apradh nai",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "saali chalti phirti cocaine hai",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "aapka per ghante ka rate kitna hai",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "paresh rawal tu sala bahut neech aadmi re",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "amrish puri badi jawani chadi hai tere andar",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "Ganja Heroine Ka Business",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "Ye Bik Gayi Hai Gormint",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Is Sajjan Ko Kya Takleef Hai Bhai",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "Mujhe Drugs Do Meme Arnab Goswami Meme",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Main Gali Nahi De Sakta Family Dekhti Hai",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bolne De Takleef Hua Hai Bechare Ko Meme Anil Kapoor",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "💀",
+            "😈"
+          ],
+          "accessibility_text": "Shakal Teri Bawasir Jaisi Hai Baat To Achi Kiya Kar Video",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Jackie Shroff Ye Saari Baatein Yaha Nahi Karte Bete Video",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Arey Bas Kar Bhai",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kaap Kahe Rahe Ho",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Ae Gaadi Start Kar",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Bas Hawa Nikal Gayi",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "9",
+      "name": "Shock, Pain & Mood",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Itni Khushi",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Arey Baap Re Mira",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Depression Me Rehta Hu",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hum Toh Fakir Admi Hai",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "He Bhagwan Kya Julm Hai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Data Khatam Khel Khatam",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "Kya Dekhna Pad Raha Hai",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mereko Toh Aise Dhak Dhak",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Are Mujhe Chakkar Ane Laga",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Main Kya Kar Sakta Hu Yaar",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yeh Jo Gareeb Ho Na Aadmi",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mujhe Apni Ghar Pe Jana Hai",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hum Logone Gareebi Dekhi Hai",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Aapki Tarah Mai Bhi Mayus Hu",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "shock laga",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hey Prabhu Original Meme free",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "aapki tarah mai bhi mayus hoon",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "girl crying at diljit's concert",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "😱",
+            "😳"
+          ],
+          "accessibility_text": "dogesh shocked after hearing music free",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "IShowspeed crying during fifa meme video",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "🇮🇳",
+            "😂"
+          ],
+          "accessibility_text": "hum to fakeer admi hain modi ji meme video",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Aisi jindagi bhagwan na kare crying politician",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Laughing Crying Video",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Main Ro Nahi Raha Hoon",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Oh God Ek Baar Dila De",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😭",
+            "💀"
+          ],
+          "accessibility_text": "Main Bahut Thak Gaya Hoon",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aaj Mood Nahi Kar Raha Hai",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🤣"
+          ],
+          "accessibility_text": "Crying And Laughing Video",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kya Kar Rahe Ho Mujhe Sharam Aa Rahi Hai",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "Hey Bhagwan Teri Leela Rajpal Yadav Meme",
+          "sound_file": "s30.opus"
+        }
+      ]
+    },
+    {
+      "identifier": "10",
+      "name": "Desi Savage & Boss",
+      "publisher": "College Meme Sound Studio",
+      "tray_image_file": "tray.png",
+      "image_data_version": "1",
+      "animated_sticker_pack": true,
+      "publisher_email": "",
+      "publisher_website": "",
+      "privacy_policy_website": "",
+      "license_agreement_website": "",
+      "stickers": [
+        {
+          "image_file": "s01.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Chalo Boy",
+          "sound_file": "s01.opus"
+        },
+        {
+          "image_file": "s02.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Hum Alag Hai",
+          "sound_file": "s02.opus"
+        },
+        {
+          "image_file": "s03.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Naam Ya Daam",
+          "sound_file": "s03.opus"
+        },
+        {
+          "image_file": "s04.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "Donny Savage",
+          "sound_file": "s04.opus"
+        },
+        {
+          "image_file": "s05.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aaiye Dekhte Hai",
+          "sound_file": "s05.opus"
+        },
+        {
+          "image_file": "s06.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kyu Hila Dala Na",
+          "sound_file": "s06.opus"
+        },
+        {
+          "image_file": "s07.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "Apun Hi Bhagwan Hai",
+          "sound_file": "s07.opus"
+        },
+        {
+          "image_file": "s08.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Khatam Tata Bye Bye",
+          "sound_file": "s08.opus"
+        },
+        {
+          "image_file": "s09.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Mai Aa Jau Kya Apni Par",
+          "sound_file": "s09.opus"
+        },
+        {
+          "image_file": "s10.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Abhi Maza Ayega Na Bhidu",
+          "sound_file": "s10.opus"
+        },
+        {
+          "image_file": "s11.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "Money Follows My Brother",
+          "sound_file": "s11.opus"
+        },
+        {
+          "image_file": "s12.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Aaj Jeetenge Kal Jeetenge",
+          "sound_file": "s12.opus"
+        },
+        {
+          "image_file": "s13.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Dekho Ab Mai Kya Karta Hu",
+          "sound_file": "s13.opus"
+        },
+        {
+          "image_file": "s14.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Shuru Majboori Me Kiye The",
+          "sound_file": "s14.opus"
+        },
+        {
+          "image_file": "s15.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Bhai Ye Toh Shuru Hote Khatam",
+          "sound_file": "s15.opus"
+        },
+        {
+          "image_file": "s16.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "ruko jara sabar karo",
+          "sound_file": "s16.opus"
+        },
+        {
+          "image_file": "s17.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "indian boy gangsta reel",
+          "sound_file": "s17.opus"
+        },
+        {
+          "image_file": "s18.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "gangsta kid after school free",
+          "sound_file": "s18.opus"
+        },
+        {
+          "image_file": "s19.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "Aaj ke zamane me hakikat sirf paisa hai",
+          "sound_file": "s19.opus"
+        },
+        {
+          "image_file": "s20.webp",
+          "emojis": [
+            "🕺",
+            "🔥"
+          ],
+          "accessibility_text": "ravi kishan and manoj tiwari banger stage",
+          "sound_file": "s20.opus"
+        },
+        {
+          "image_file": "s21.webp",
+          "emojis": [
+            "🗿",
+            "😎"
+          ],
+          "accessibility_text": "tony stark cool flex meme template download free",
+          "sound_file": "s21.opus"
+        },
+        {
+          "image_file": "s22.webp",
+          "emojis": [
+            "💸",
+            "🤑"
+          ],
+          "accessibility_text": "I Am Rich",
+          "sound_file": "s22.opus"
+        },
+        {
+          "image_file": "s23.webp",
+          "emojis": [
+            "👋",
+            "😂"
+          ],
+          "accessibility_text": "Morph Bye Bye Video",
+          "sound_file": "s23.opus"
+        },
+        {
+          "image_file": "s24.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Abhi Maza Aayega Na Bhidu Johnny Lever Meme",
+          "sound_file": "s24.opus"
+        },
+        {
+          "image_file": "s25.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Abhi Pata Chalega Meme Template Surprise Meme",
+          "sound_file": "s25.opus"
+        },
+        {
+          "image_file": "s26.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Kehna Kya Chahte Ho",
+          "sound_file": "s26.opus"
+        },
+        {
+          "image_file": "s27.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bas Din Bhar Mobile",
+          "sound_file": "s27.opus"
+        },
+        {
+          "image_file": "s28.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Bahut Tez Ho Rahe Ho",
+          "sound_file": "s28.opus"
+        },
+        {
+          "image_file": "s29.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Humko Sikha Riya Hai",
+          "sound_file": "s29.opus"
+        },
+        {
+          "image_file": "s30.webp",
+          "emojis": [
+            "😂",
+            "🔥"
+          ],
+          "accessibility_text": "Yeh Budda Mere Beech",
+          "sound_file": "s30.opus"
+        }
+      ]
+    }
+  ]
+}
