@@ -91,12 +91,12 @@ adb install -r MemeSound_Vol1_300_Stickers.apk
 adb install -r MemeSound_Vol2_240_Stickers.apk
 ```
 
-### Option 3: Windows PC (1-Click Soundboard + 540 MP4 Clips with Sound)
-WhatsApp Desktop for Windows stores stickers inside an encrypted app package (no local drop-folder exists), and third-party Android sticker packs stay on the phone unless favorited. For PC, use [`pc/Setup_MemeSound_PC.bat`](pc/README.md):
+### Option 3: Windows PC (1-Click QuickSend Soundboard — Zero Drag & Drop!)
+WhatsApp Desktop for Windows stores stickers inside an encrypted app package (no local drop-folder exists), and third-party Android sticker packs don't always show up automatically. Use [`pc/Setup_MemeSound_PC.bat`](pc/README.md):
 1. Download **`Setup_MemeSound_PC.bat`** from [Releases](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/tag/v1.0.0) and double-click it.
-2. It downloads `MemeSound_PC_All540.zip`, extracts all **540 `512×512` H.264+AAC MP4 clips with sound** into `%USERPROFILE%\Pictures\MemeSoundStickers\`, creates a Desktop shortcut, and opens the **100% offline Soundboard**.
-3. Click any meme to preview with sound, or drag the MP4 straight into WhatsApp Desktop / WhatsApp Web!
-4. To sync *native* Sound Stickers to PC Favorites, simply star (⭐) them on your phone.
+2. It downloads `MemeSound_PC_All540.zip`, extracts all **540 `512×512` H.264+AAC MP4 clips with sound** into `%USERPROFILE%\Pictures\MemeSoundStickers\`, creates a Desktop shortcut, and launches the **built-in PowerShell QuickSend helper** (`MemeSound_QuickSend.ps1` — zero Python/Node needed!) + offline Soundboard.
+3. Click **`⚡ Paste to WA`** on any meme → it copies the actual MP4 file, switches focus to WhatsApp Desktop/Web, and presses **Ctrl+V** automatically — just hit **Enter**!
+   - **Native tray sync tip (no starring all 540!):** Send just **1 sticker from each of the 18 packs** on your phone to *"Message Yourself"*, then restart WhatsApp Desktop while your phone is online to pull the updated sticker manifest.
 
 ---
 

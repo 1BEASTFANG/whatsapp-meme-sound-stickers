@@ -5,17 +5,20 @@
 
 ### Two Ways to Use All 540 Memes on PC:
 
-#### 1. 1-Click PC Soundboard + All 540 MP4 Clips (Fastest — works for you & friends!)
-1. Download just **1 file**: [`Setup_MemeSound_PC.bat`](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/Setup_MemeSound_PC.bat) (right-click → *Save link as...*, or grab it from the repo's `pc/` folder).
+#### 1. 1-Click QuickSend Soundboard (Zero drag-and-drop!)
+1. Download just **1 file**: [`Setup_MemeSound_PC.bat`](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/Setup_MemeSound_PC.bat).
 2. Double-click **`Setup_MemeSound_PC.bat`**.
 3. It automatically:
    - Downloads **`MemeSound_PC_All540.zip`** from GitHub Releases
    - Extracts all **540 `512×512` H.264+AAC MP4 clips with sound** (organized into 18 pack folders) into `%USERPROFILE%\Pictures\MemeSoundStickers\`
    - Creates a **Desktop shortcut** (`MemeSound PC Soundboard`)
-   - Opens the **100% offline interactive Soundboard** (`MemeSound_Soundboard.html`) + the `clips/` folder!
-4. Search any meme → click to **preview with sound** → **drag & drop** the MP4 straight into any WhatsApp Desktop or WhatsApp Web chat (plays with full sound!).
+   - Launches the **100% local QuickSend helper** (`MemeSound_QuickSend.ps1`, built-in Windows PowerShell — zero Python/Node needed!) + opens the Soundboard!
+4. Keep your chat open in **WhatsApp Desktop** (or **WhatsApp Web**), search any meme, and click **`⚡ Paste to WA`** → it copies the actual MP4 file, switches focus to WhatsApp, and presses **Ctrl+V** automatically — just hit **Enter**!
+   - **`📋`** copies the MP4 file to clipboard without switching windows (works in Discord, Telegram, Slack too).
+   - **`📂`** reveals the exact MP4 file in Explorer.
 
-#### 2. Sync Native Sound Stickers from Your Phone to PC
-1. Open WhatsApp on your phone (`Android` with `Vol 1` + `Vol 2` installed).
-2. Send your favorite stickers to **"Message Yourself"** or long-press → **Add to Favorites (⭐)**.
-3. On **WhatsApp Desktop (`v2.2649+`)**, your starred sound stickers automatically sync into the **Favorites (⭐)** sticker tab with working tap-to-play sound!
+#### 2. Sync Native Sound Stickers from Phone (No Starring All 540!)
+WhatsApp Desktop often hides third-party Android sticker packs until synced:
+1. Open WhatsApp on your phone (`Vol 1` + `Vol 2` installed).
+2. Send just **1 sticker from each of the 18 packs** to **"Message Yourself"** (instead of starring all 540 individually!).
+3. Restart **WhatsApp Desktop** while your phone is online to pull the updated sticker manifest into your linked device.

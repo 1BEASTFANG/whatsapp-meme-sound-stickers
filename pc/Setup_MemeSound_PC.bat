@@ -17,8 +17,8 @@ set "DEST=%USERPROFILE%\Pictures\MemeSoundStickers"
 set "ZIPFILE=%TEMP%\MemeSound_PC_All540.zip"
 set "URL=https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_PC_All540.zip"
 
-if exist "%DEST%\MemeSound_Soundboard.html" (
-    echo [OK] MemeSoundStickers already installed at:
+if exist "%DEST%\MemeSound_QuickSend.ps1" (
+    echo [OK] MemeSoundStickers QuickSend already installed at:
     echo      %DEST%
     goto launch
 )
@@ -45,10 +45,9 @@ powershell -NoProfile -Command "$ws = New-Object -ComObject WScript.Shell; $s = 
 
 :launch
 echo.
-echo [DONE] Opening MemeSound PC Soundboard and clips folder...
-start "" "%DEST%\MemeSound_Soundboard.html"
-start "" "%DEST%\clips"
+echo [DONE] Launching MemeSound PC Soundboard with 1-Click QuickSend...
+start "" "%DEST%\Open_MemeSound_PC.bat"
 echo.
-echo Drag any MP4 straight into a WhatsApp Desktop/Web chat to send with sound!
-timeout /t 4 >nul
+echo Click "Paste to WA" on any meme - it auto-pastes into WhatsApp!
+timeout /t 3 >nul
 exit /b 0

@@ -411,20 +411,11 @@ def main():
     catalog.sort(key=lambda x: x["rel"])
     catalog_js = "window.MEMESOUND_CATALOG = " + json.dumps(catalog, ensure_ascii=False) + ";\n"
     (PC_DIST / "catalog.js").write_text(catalog_js, encoding="utf-8")
-    (PC_DIST / "MemeSound_Soundboard.html").write_text(HTML_TEMPLATE, encoding="utf-8")
-
-    # Add convenient local launcher inside the extracted folder
-    launcher = (
-        "@echo off\r\n"
-        "title MemeSound PC Soundboard\r\n"
-        "start \"\" \"%~dp0MemeSound_Soundboard.html\"\r\n"
-        "start \"\" \"%~dp0clips\"\r\n"
-    )
-    (PC_DIST / "Open_MemeSound_PC.bat").write_text(launcher, encoding="utf-8")
-
-    # Copy HTML + catalog.js into repo pc/ folder too so source is open & inspectable
+    # Copy QuickSend HTML, helper script, launcher + catalog.js cleanly
     PC_DIR.mkdir(exist_ok=True)
-    (PC_DIR / "MemeSound_Soundboard.html").write_text(HTML_TEMPLATE, encoding="utf-8")
+    shutil.copy2(PC_DIR / "MemeSound_Soundboard.html", PC_DIST / "MemeSound_Soundboard.html")
+    shutil.copy2(PC_DIR / "MemeSound_QuickSend.ps1", PC_DIST / "MemeSound_QuickSend.ps1")
+    shutil.copy2(PC_DIR / "Open_MemeSound_PC.bat", PC_DIST / "Open_MemeSound_PC.bat")
     (PC_DIR / "catalog.js").write_text(catalog_js, encoding="utf-8")
 
     # Zip into APKs/MemeSound_PC_All540.zip (store MP4/JPG directly for blazing speed & small overhead)
