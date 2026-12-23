@@ -1,7 +1,8 @@
-# Built APKs (published via GitHub Releases, not tracked in Git)
+# Built APKs / EXE (published via GitHub Releases, not tracked in Git)
 APKs/
 *.apk
 *.aab
+*.exe
 
 # Intermediate / upstream reference directories
 assets_built/

@@ -1,5 +1,5 @@
+"""Build clean PC clips pack (540 H.264+AAC 512x512 MP4 clips + thumbnails + catalog.json) for MemeSoundPopup.exe."""
 import json
-import os
 import re
 import shutil
 import struct
@@ -10,11 +10,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from PIL import Image
 
-REPO_DIR = Path(r"C:\Users\lenovo\.gemini\antigravity\scratch\MemeSoundStickers")
-PC_DIR = REPO_DIR / "pc"
+REPO_DIR = Path(__file__).resolve().parent.parent
 PC_DIST = REPO_DIR / "pc_dist" / "MemeSoundStickers"
 ZIP_OUT = REPO_DIR / "APKs" / "MemeSound_PC_All540.zip"
-FF = r"C:\Users\lenovo\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.exe"
+FF = shutil.which("ffmpeg") or "ffmpeg"
 
 def safe_name(s: str, max_len: int = 44) -> str:
     s = re.sub(r"[^a-zA-Z0-9]+", "_", s).strip("_")
@@ -65,290 +64,6 @@ def convert_one(task):
         mp4_out.unlink(missing_ok=True)
         return None
 
-HTML_TEMPLATE = r"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MemeSound PC Soundboard (540 Memes with Sound)</title>
-<style>
-  :root {
-    --bg: #0b141a;
-    --panel: #111b21;
-    --card: #1f2c34;
-    --card-hover: #263640;
-    --accent: #00a884;
-    --accent2: #ff4864;
-    --text: #e9edef;
-    --muted: #8696a0;
-    --border: #2a3942;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    min-height: 100vh;
-  }
-  header {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(17, 27, 33, 0.96);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--border);
-    padding: 14px 20px;
-  }
-  .top-row {
-    display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
-    max-width: 1400px; margin: 0 auto;
-  }
-  .brand { display: flex; align-items: center; gap: 10px; }
-  .badge {
-    width: 40px; height: 40px; border-radius: 12px;
-    background: linear-gradient(135deg, #ff4864, #7c4dff);
-    display: grid; place-items: center; font-weight: 800; font-size: 16px;
-  }
-  h1 { font-size: 18px; font-weight: 700; }
-  .sub { font-size: 12px; color: var(--muted); }
-  .controls { display: flex; gap: 8px; flex: 1; max-width: 560px; }
-  input[type="search"] {
-    flex: 1; background: #202c33; border: 1px solid var(--border);
-    color: var(--text); padding: 10px 14px; border-radius: 20px; font-size: 14px; outline: none;
-  }
-  input[type="search"]:focus { border-color: var(--accent); }
-  .btn {
-    background: #202c33; border: 1px solid var(--border); color: var(--text);
-    padding: 8px 13px; border-radius: 18px; font-size: 13px; cursor: pointer;
-    text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
-    transition: background .15s;
-  }
-  .btn:hover { background: #2f404a; }
-  .btn.primary { background: var(--accent); color: #071915; border-color: var(--accent); font-weight: 600; }
-  .btn.primary:hover { background: #06cf9c; }
-  .notice {
-    max-width: 1400px; margin: 12px auto 0; padding: 10px 14px;
-    background: #17252d; border: 1px solid var(--border); border-radius: 12px;
-    font-size: 12.5px; color: #cfd8dc; line-height: 1.5;
-  }
-  .notice strong { color: #06cf9c; }
-  .chips {
-    max-width: 1400px; margin: 12px auto 0; padding: 0 20px;
-    display: flex; flex-wrap: wrap; gap: 7px;
-  }
-  .chip {
-    background: #1f2c34; border: 1px solid var(--border); color: var(--muted);
-    padding: 6px 12px; border-radius: 16px; font-size: 12px; cursor: pointer;
-  }
-  .chip.active { background: var(--accent); color: #061813; border-color: var(--accent); font-weight: 600; }
-  main { max-width: 1400px; margin: 16px auto 40px; padding: 0 20px; }
-  .stats { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-    gap: 14px;
-  }
-  .card {
-    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    overflow: hidden; display: flex; flex-direction: column;
-    transition: transform .12s, border-color .12s, background .15s;
-  }
-  .card:hover { transform: translateY(-2px); border-color: var(--accent); background: var(--card-hover); }
-  .media {
-    position: relative; width: 100%; aspect-ratio: 1 / 1; background: #12161a; cursor: pointer;
-  }
-  .media video { width: 100%; height: 100%; object-fit: contain; display: block; }
-  .sound-pill {
-    position: absolute; right: 8px; bottom: 8px;
-    background: rgba(0,0,0,0.72); color: #fff; font-size: 11px;
-    padding: 4px 8px; border-radius: 12px; pointer-events: none;
-  }
-  .body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
-  .title { font-size: 13px; font-weight: 600; line-height: 1.3; }
-  .meta { font-size: 11px; color: var(--muted); }
-  .actions { display: flex; gap: 6px; margin-top: auto; }
-  .actions .btn { flex: 1; justify-content: center; padding: 6px 8px; font-size: 11.5px; border-radius: 10px; }
-  .toast {
-    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-    background: var(--accent); color: #051814; font-weight: 700;
-    padding: 10px 18px; border-radius: 20px; font-size: 13px;
-    display: none; z-index: 99; box-shadow: 0 6px 24px rgba(0,0,0,0.5);
-  }
-</style>
-</head>
-<body>
-<header>
-  <div class="top-row">
-    <div class="brand">
-      <div class="badge">MS</div>
-      <div>
-        <h1>MemeSound PC Soundboard</h1>
-        <div class="sub">540 Animated Memes with Sound • 18 Packs • 100% Offline</div>
-      </div>
-    </div>
-    <div class="controls">
-      <input type="search" id="q" placeholder="Search meme (e.g. hera pheri, homelander, mirzapur, puneet)...">
-      <button class="btn" id="stopBtn" title="Stop all playing sounds">⏹ Stop</button>
-      <a class="btn primary" href="https://web.whatsapp.com" target="_blank" rel="noopener">WhatsApp Web ↗</a>
-    </div>
-  </div>
-  <div class="notice">
-    <strong>PC Tip:</strong> WhatsApp Desktop doesn't have a local sticker drop-folder (it stores stickers encrypted). Click any meme below to <strong>preview with sound</strong>, or click <strong>Save / Drag MP4</strong> straight into any WhatsApp Desktop / Web chat — it plays with full audio! To sync <em>native</em> Sound Stickers to PC Favorites, simply star (⭐) them on your phone.
-  </div>
-</header>
-
-<div class="chips" id="chips"></div>
-
-<main>
-  <div class="stats" id="stats"></div>
-  <div class="grid" id="grid"></div>
-</main>
-<div class="toast" id="toast"></div>
-
-<script src="catalog.js"></script>
-<script>
-  const ITEMS = window.MEMESOUND_CATALOG || [];
-  const chipsEl = document.getElementById("chips");
-  const gridEl = document.getElementById("grid");
-  const qEl = document.getElementById("q");
-  const statsEl = document.getElementById("stats");
-  const toastEl = document.getElementById("toast");
-
-  let activePack = "ALL";
-  let currentVid = null;
-
-  function showToast(msg) {
-    toastEl.textContent = msg;
-    toastEl.style.display = "block";
-    clearTimeout(window._t);
-    window._t = setTimeout(() => { toastEl.style.display = "none"; }, 2200);
-  }
-
-  function stopCurrent() {
-    if (currentVid) {
-      currentVid.pause();
-      currentVid.muted = true;
-      currentVid = null;
-    }
-  }
-  document.getElementById("stopBtn").onclick = stopCurrent;
-
-  const packSet = new Map();
-  ITEMS.forEach(it => {
-    const key = `${it.vol.toUpperCase()} • ${it.pack}`;
-    packSet.set(key, (packSet.get(key) || 0) + 1);
-  });
-
-  function renderChips() {
-    chipsEl.innerHTML = "";
-    const allChip = document.createElement("button");
-    allChip.className = "chip" + (activePack === "ALL" ? " active" : "");
-    allChip.textContent = `All (${ITEMS.length})`;
-    allChip.onclick = () => { activePack = "ALL"; renderChips(); render(); };
-    chipsEl.appendChild(allChip);
-
-    for (const [k, cnt] of packSet.entries()) {
-      const b = document.createElement("button");
-      b.className = "chip" + (activePack === k ? " active" : "");
-      b.textContent = `${k} (${cnt})`;
-      b.onclick = () => { activePack = k; renderChips(); render(); };
-      chipsEl.appendChild(b);
-    }
-  }
-
-  function render() {
-    stopCurrent();
-    const term = qEl.value.trim().toLowerCase();
-    const filtered = ITEMS.filter(it => {
-      const pk = `${it.vol.toUpperCase()} • ${it.pack}`;
-      if (activePack !== "ALL" && pk !== activePack) return false;
-      if (!term) return true;
-      return (it.title + " " + it.pack + " " + it.emojis + " " + it.file).toLowerCase().includes(term);
-    });
-    statsEl.textContent = `Showing ${filtered.length} of ${ITEMS.length} sound memes — click a video to play sound, or drag the MP4 file from its folder directly into WhatsApp Desktop.`;
-    gridEl.innerHTML = "";
-
-    const frag = document.createDocumentFragment();
-    for (const it of filtered) {
-      const card = document.createElement("div");
-      card.className = "card";
-
-      const media = document.createElement("div");
-      media.className = "media";
-      const vid = document.createElement("video");
-      vid.src = it.rel;
-      vid.loop = true;
-      vid.muted = true;
-      vid.preload = "none";
-      vid.playsInline = true;
-      if (it.thumb) vid.poster = it.thumb;
-
-      const pill = document.createElement("div");
-      pill.className = "sound-pill";
-      pill.textContent = "🔊 Tap to play";
-
-      media.onmouseenter = () => { if (vid !== currentVid) vid.play().catch(()=>{}); };
-      media.onmouseleave = () => { if (vid !== currentVid) vid.pause(); };
-      media.onclick = () => {
-        if (currentVid === vid && !vid.muted) {
-          stopCurrent();
-          pill.textContent = "🔊 Tap to play";
-        } else {
-          stopCurrent();
-          currentVid = vid;
-          vid.currentTime = 0;
-          vid.muted = false;
-          vid.play().catch(()=>{});
-          pill.textContent = "🔊 Playing";
-        }
-      };
-
-      media.appendChild(vid);
-      media.appendChild(pill);
-
-      const body = document.createElement("div");
-      body.className = "body";
-      const title = document.createElement("div");
-      title.className = "title";
-      title.textContent = `${it.title} ${it.emojis}`;
-      const meta = document.createElement("div");
-      meta.className = "meta";
-      meta.textContent = `${it.vol.toUpperCase()} • ${it.pack}`;
-
-      const actions = document.createElement("div");
-      actions.className = "actions";
-      const dl = document.createElement("a");
-      dl.className = "btn primary";
-      dl.href = it.rel;
-      dl.download = it.file;
-      dl.textContent = "⬇ MP4";
-
-      const cp = document.createElement("button");
-      cp.className = "btn";
-      cp.textContent = "📋 Path";
-      cp.onclick = () => {
-        navigator.clipboard?.writeText(it.rel.replace(/\//g, "\\"));
-        showToast("Copied: " + it.file);
-      };
-
-      actions.appendChild(dl);
-      actions.appendChild(cp);
-      body.appendChild(title);
-      body.appendChild(meta);
-      body.appendChild(actions);
-      card.appendChild(media);
-      card.appendChild(body);
-      frag.appendChild(card);
-    }
-    gridEl.appendChild(frag);
-  }
-
-  qEl.addEventListener("input", render);
-  renderChips();
-  render();
-</script>
-</body>
-</html>
-"""
-
 def main():
     t0 = time.time()
     if PC_DIST.exists():
@@ -377,7 +92,6 @@ def main():
                 tname = f"{idx:02d}_{safe_name(title, 40)}.jpg"
                 mp4_out = out_dir / fname
                 thumb_out = thumb_dir / tname
-                # Save lightweight JPG poster frame synchronously (super fast!)
                 if not thumb_out.exists():
                     im = Image.open(wp)
                     im.seek(0)
@@ -394,39 +108,22 @@ def main():
                 }
                 tasks.append((wp, op, mp4_out, meta))
 
-    print(f"Converting {len(tasks)} stickers -> 512x512 H.264+AAC MP4 clips...", flush=True)
     catalog = []
-    done = 0
     with ThreadPoolExecutor(max_workers=6) as ex:
-        futs = [ex.submit(convert_one, t) for t in tasks]
-        for f in as_completed(futs):
-            done += 1
+        for f in as_completed([ex.submit(convert_one, t) for t in tasks]):
             res = f.result()
             if res:
                 catalog.append(res)
-            if done % 60 == 0 or done == len(tasks):
-                print(f"  {done}/{len(tasks)} | ok={len(catalog)} | elapsed={time.time()-t0:.0f}s", flush=True)
 
-    # Sort catalog cleanly by rel path
     catalog.sort(key=lambda x: x["rel"])
-    catalog_js = "window.MEMESOUND_CATALOG = " + json.dumps(catalog, ensure_ascii=False) + ";\n"
-    (PC_DIST / "catalog.js").write_text(catalog_js, encoding="utf-8")
-    # Copy QuickSend HTML, helper script, launcher + catalog.js cleanly
-    PC_DIR.mkdir(exist_ok=True)
-    shutil.copy2(PC_DIR / "MemeSound_Soundboard.html", PC_DIST / "MemeSound_Soundboard.html")
-    shutil.copy2(PC_DIR / "MemeSound_QuickSend.ps1", PC_DIST / "MemeSound_QuickSend.ps1")
-    shutil.copy2(PC_DIR / "Open_MemeSound_PC.bat", PC_DIST / "Open_MemeSound_PC.bat")
-    (PC_DIR / "catalog.js").write_text(catalog_js, encoding="utf-8")
+    (PC_DIST / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False), encoding="utf-8")
 
-    # Zip into APKs/MemeSound_PC_All540.zip (store MP4/JPG directly for blazing speed & small overhead)
-    print(f"Zipping {len(catalog)} clips into {ZIP_OUT}...", flush=True)
     ZIP_OUT.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(ZIP_OUT, "w", compression=zipfile.ZIP_STORED) as z:
         for p in sorted(PC_DIST.rglob("*")):
             if p.is_file():
                 z.write(p, p.relative_to(PC_DIST.parent))
-    sz_mb = ZIP_OUT.stat().st_size / 1024 / 1024
-    print(f"DONE! {len(catalog)}/540 MP4 clips packaged into {ZIP_OUT.name} ({sz_mb:.2f} MB) in {time.time()-t0:.0f}s")
+    print(f"DONE! {len(catalog)} clips packaged into {ZIP_OUT.name} ({ZIP_OUT.stat().st_size/1024/1024:.2f} MB) in {time.time()-t0:.0f}s")
 
 if __name__ == "__main__":
     main()
