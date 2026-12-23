@@ -18,8 +18,10 @@ Because WhatsApp enforces a hard limit of **10 packs × 30 stickers = 300 sticke
 
 | App | Package ID | Packs | Stickers | Size | Download |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **MemeSound Vol 1** | `com.college.memesound.vol1` | 10 | **300** | 96.56 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol1_300_Stickers.apk) |
-| **MemeSound Vol 2** | `com.college.memesound.vol2` | 8 | **240** | 84.34 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol2_240_Stickers.apk) |
+| **MemeSound Vol 1** (Android) | `com.college.memesound.vol1` | 10 | **300** | 96.56 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol1_300_Stickers.apk) |
+| **MemeSound Vol 2** (Android) | `com.college.memesound.vol2` | 8 | **240** | 84.34 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol2_240_Stickers.apk) |
+| **PC 1-Click Installer** (Windows) | `Setup_MemeSound_PC.bat` | 18 | **540** | ~2 KB | [Download BAT](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/Setup_MemeSound_PC.bat) |
+| **PC Offline Pack** (Windows) | `MemeSound_PC_All540.zip` | 18 | **540 MP4s** | Release Asset | [Download ZIP](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_PC_All540.zip) |
 
 All release artifacts and checksums are available on the [Releases page](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/tag/v1.0.0) (`SHA256SUMS.txt`).
 
@@ -88,6 +90,13 @@ See **[`pack_catalog.md`](pack_catalog.md)** for the full sticker-by-sticker lis
 adb install -r MemeSound_Vol1_300_Stickers.apk
 adb install -r MemeSound_Vol2_240_Stickers.apk
 ```
+
+### Option 3: Windows PC (1-Click Soundboard + 540 MP4 Clips with Sound)
+WhatsApp Desktop for Windows stores stickers inside an encrypted app package (no local drop-folder exists), and third-party Android sticker packs stay on the phone unless favorited. For PC, use [`pc/Setup_MemeSound_PC.bat`](pc/README.md):
+1. Download **`Setup_MemeSound_PC.bat`** from [Releases](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/tag/v1.0.0) and double-click it.
+2. It downloads `MemeSound_PC_All540.zip`, extracts all **540 `512×512` H.264+AAC MP4 clips with sound** into `%USERPROFILE%\Pictures\MemeSoundStickers\`, creates a Desktop shortcut, and opens the **100% offline Soundboard**.
+3. Click any meme to preview with sound, or drag the MP4 straight into WhatsApp Desktop / WhatsApp Web!
+4. To sync *native* Sound Stickers to PC Favorites, simply star (⭐) them on your phone.
 
 ---
 

@@ -5,6 +5,7 @@ APKs/
 
 # Intermediate / upstream reference directories
 assets_built/
+pc_dist/
 whatsapp-stickers-ref/
 
 # Android & Gradle build artifacts
