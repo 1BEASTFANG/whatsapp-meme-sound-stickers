@@ -1,4 +1,4 @@
-# WhatsApp Meme Sound Stickers (540 Animated Audio Stickers)
+# WhatsApp Meme Sound Stickers (540 Animated Audio Stickers — Android)
 
 ![Platform](https://img.shields.io/badge/Platform-Android_5.0%2B-3DDC84?logo=android&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-2.26.48.10%2B-25D366?logo=whatsapp&logoColor=white)
@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/License-BSD-blue)
 ![Release](https://img.shields.io/github/v/release/1BEASTFANG/whatsapp-meme-sound-stickers?color=7C4DFF)
 
-An open-source collection of **540 animated WhatsApp Sound Stickers** across **18 themed packs** — built specifically for Indian college groups, friend circles, roast battles, and mature/dark meme banter — powered by Meta's official **WhatsApp Sticker Sounds API** (`animated_sticker_pack: true` + normalized mono `.opus` audio).
+An open-source Android collection of **540 animated WhatsApp Sound Stickers** across **18 themed packs** — built specifically for Indian college groups, friend circles, roast battles, and mature/dark meme banter — powered by Meta's official **WhatsApp Sticker Sounds API** (`animated_sticker_pack: true` + normalized mono `.opus` audio).
 
 > **Hinglish Quick Start:** Neeche **Releases** se dono APKs download karke phone mein install karo, har app open karke har pack ke saamne **`+`** button dabao → **Add to WhatsApp**. Chat mein sticker bhejne ke baad speaker icon par tap karo aur sound suno (by default muted rehta hai)!
 
@@ -14,14 +14,12 @@ An open-source collection of **540 animated WhatsApp Sound Stickers** across **1
 
 ## Download APKs (`v1.0.0`)
 
-Because WhatsApp enforces a hard limit of **10 packs × 30 stickers = 300 stickers per Android app**, the 540 stickers are split cleanly into **2 standalone apps**:
+Because WhatsApp enforces a hard limit of **10 packs × 30 stickers = 300 stickers per Android app**, the 540 stickers are split cleanly into **2 standalone Android apps**:
 
-| App | Package ID / File | Packs | Stickers | Size | Download |
+| App | Package ID | Packs | Stickers | Size | Download |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **MemeSound Vol 1** (Android) | `com.college.memesound.vol1` | 10 | **300** | 96.56 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol1_300_Stickers.apk) |
-| **MemeSound Vol 2** (Android) | `com.college.memesound.vol2` | 8 | **240** | 84.34 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol2_240_Stickers.apk) |
-| **MemeSound Popup** (Windows PC) | `MemeSoundPopup.exe` | 18 | **540** | ~33 KB | [Download EXE](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSoundPopup.exe) |
-| **PC Clips Pack** *(auto-downloaded by EXE)* | `MemeSound_PC_All540.zip` | 18 | **540 MP4s** | 103.25 MB | [Download ZIP](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_PC_All540.zip) |
+| **MemeSound Vol 1** | `com.college.memesound.vol1` | 10 | **300** | 96.56 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol1_300_Stickers.apk) |
+| **MemeSound Vol 2** | `com.college.memesound.vol2` | 8 | **240** | 84.34 MB | [Download APK](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSound_Vol2_240_Stickers.apk) |
 
 All release artifacts and checksums are available on the [Releases page](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/tag/v1.0.0) (`SHA256SUMS.txt`).
 
@@ -29,8 +27,6 @@ All release artifacts and checksums are available on the [Releases page](https:/
 ```text
 5f92ab90b8838155534c0cf316dd4e1abcff2f88a9f751e48521292c33d228a3  MemeSound_Vol1_300_Stickers.apk
 9158872742be32bc23fe81e9f97e84274bc9ae9f5138a2558418086f4233455e  MemeSound_Vol2_240_Stickers.apk
-eb172924d329cf68293a42c8eb6ab09fa1932bbdb022cb69203ed2d6ec0d43e9  MemeSoundPopup.exe
-6f89db925205a03cdfa6f83eb2e0aa3013edf2bd91d64dbe52b24647c823572e  MemeSound_PC_All540.zip
 ```
 
 ---
@@ -92,16 +88,6 @@ See **[`pack_catalog.md`](pack_catalog.md)** for the full sticker-by-sticker lis
 adb install -r MemeSound_Vol1_300_Stickers.apk
 adb install -r MemeSound_Vol2_240_Stickers.apk
 ```
-
-### Option 3: Windows PC — `MemeSoundPopup.exe` (Background Hotkey Popup!)
-Download **1 single file** ([`MemeSoundPopup.exe`](https://github.com/1BEASTFANG/whatsapp-meme-sound-stickers/releases/download/v1.0.0/MemeSoundPopup.exe), ~33 KB — zero Python/Node/Electron!) and double-click it:
-1. On first launch, it automatically downloads `MemeSound_PC_All540.zip` (all 540 `512×512` H.264+AAC MP4 clips with sound) into `%LOCALAPPDATA%\MemeSoundPopup\`.
-2. It runs quietly in the **System Tray** (`M` icon).
-3. Inside **any** WhatsApp Desktop / Web / Discord / Telegram chat, press **`Ctrl + Shift + 8`** *(default — keeps `*` working! Switchable in tray menu to `Alt+8`, `Ctrl+Shift+M`, or `Shift+8`)*.
-4. Type a meme name → press **`Enter`** → popup closes, returns straight to your exact chat window, pastes the MP4 with sound (and toggle **`Auto-Send (Enter)`** inside the popup to send automatically!).
-5. Optional tray toggles: **Start with Windows**, **Global Hotkey**, **Auto-Send**, **Open Clips Folder**.
-
-> **Native phone-to-PC tray note:** WhatsApp Desktop stores stickers in an encrypted package with no local drop-folder. To sync *native* Sound Stickers from your Android phone without starring all 540, send just **1 sticker from each of the 18 packs** to *"Message Yourself"* and restart WhatsApp Desktop.
 
 ---
 
